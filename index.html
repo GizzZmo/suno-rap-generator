@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suno 6.1 Rap Prompt Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Suno 6.1 Pro Rap Prompt Generator</h1>
+    <p>Local-first · Inspired by OHHLA.com · Runs entirely in your browser</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <label for="lyrics">Paste rap lyrics (from OHHLA or original)</label>
+      <textarea id="lyrics" rows="16" placeholder="Paste lyrics here...
+
+Separate sections with blank lines or use labels like:
+
+Pre-Chorus:
+...
+
+Chorus:
+...
+
+Verse 2:
+..."></textarea>
+      <div class="actions">
+        <button id="generate">Generate Prompts</button>
+        <button id="clear" type="button">Clear</button>
+      </div>
+    </section>
+
+    <section class="output-section" id="output" hidden>
+      <div class="prompt-box">
+        <div class="prompt-header">
+          <h2>Style Prompt</h2>
+          <button class="copy" data-target="style-text">Copy</button>
+        </div>
+        <pre id="style-text"></pre>
+      </div>
+
+      <div class="prompt-box">
+        <div class="prompt-header">
+          <h2>Lyrics + Directions</h2>
+          <button class="copy" data-target="lyrics-text">Copy</button>
+        </div>
+        <pre id="lyrics-text"></pre>
+      </div>
+
+      <div class="prompt-box">
+        <div class="prompt-header">
+          <h2>Suggested Exclude</h2>
+          <button class="copy" data-target="exclude-text">Copy</button>
+        </div>
+        <pre id="exclude-text"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Paste into Suno 6.1 Pro Custom Mode · Style field + Lyrics field · Select v6.1 model</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
